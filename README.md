@@ -1,5 +1,7 @@
 # Essential Embedded System Knowledge in the Automotive Industry
 
+**Tiếng Việt** | [English](readme/README_en.md) | [中文](readme/README_cn.md)
+
 Tổng hợp kiến thức nền tảng về lập trình nhúng STM32F103 (dòng phổ biến trong nhúng ô tô): ngắt, Timer, các chuẩn giao tiếp (SPI/UART/I2C/CAN/LIN), ADC, DMA, bộ nhớ Flash và kiến trúc AUTOSAR. Các ví dụ code sử dụng thư viện chuẩn STM32 SPL (Standard Peripheral Library).
 
 <img src=".assets/readme-banner.png" alt="image alt">
@@ -995,7 +997,7 @@ Quá trình truyền/nhận có thể mô tả như sau:
 
 - Bắt đầu truyền/nhận, UART xóa hết data trong thanh ghi DR để đảm bảo data đúng.
 - Truyền: Gửi đi từng byte data. Sau đó đợi cờ TXE bật lên.
-- Nhận: Đọc data từ bộ UART, chờ cờ RNXE bật lên.
+- Nhận: Chờ cờ RXNE bật lên, rồi đọc data từ bộ UART.
 - Đối với mảng dữ liệu, lặp lại quá trình cho từng byte.
   
 ## Ngắt ngoài, ngắt Timer, ngắt truyền thông (chi tiết cấu hình)
@@ -1195,7 +1197,7 @@ STM32F1 có 2 bộ DMA (DMA1, DMA2 — DMA2 chỉ có trên các dòng high-dens
 - Có 4 mức ưu tiên có thể lập trình cho mỗi Channel.
 - Kích thước dữ liệu truyền mỗi lần: 1 byte, 2 byte (Half Word) hoặc 4 byte (Word).
 - Hỗ trợ lặp lại liên tục việc truyền dữ liệu (Circular mode).
-- Có 5 cờ báo trạng thái/ngắt cho mỗi channel: Half Transfer, Transfer Complete, Transfer Error (và trên các dòng có FIFO: FIFO Error, Direct Mode Error).
+- Có 3 cờ báo trạng thái/ngắt cho mỗi channel: Half Transfer, Transfer Complete, Transfer Error (các dòng có FIFO có thêm 2 cờ: FIFO Error, Direct Mode Error).
 - Có thể truy cập bộ nhớ Flash, SRAM và các bus ngoại vi APB1, APB2.
 - Số lượng dữ liệu mỗi lần truyền có thể lập trình lên tới 65535.
 - Cả DMA1 và DMA2 đều hỗ trợ chế độ truyền memory-to-memory (M2M) trên các channel của mình.
