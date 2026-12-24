@@ -1,5 +1,7 @@
 # 汽车行业嵌入式系统基础知识
 
+![MCU: STM32F103](https://img.shields.io/badge/MCU-STM32F103-03234B?logo=stmicroelectronics&logoColor=white) ![Core: ARM Cortex-M3](https://img.shields.io/badge/Core-ARM%20Cortex--M3-0091BD?logo=arm&logoColor=white) ![Language: C](https://img.shields.io/badge/Language-C-A8B9CC?logo=c&logoColor=white) ![IDE: STM32CubeIDE](https://img.shields.io/badge/IDE-STM32CubeIDE-1D6FB8?logo=stmicroelectronics&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](../LICENSE)
+
 [Tiếng Việt](../README.md) | [English](README_en.md) | **中文**
 
 本文汇总 STM32F103（汽车嵌入式领域常用系列）嵌入式编程的基础知识：中断、定时器、通信协议（SPI/UART/I2C/CAN/LIN）、ADC、DMA、Flash 存储器以及 AUTOSAR 架构。示例代码使用 STM32 标准外设库 SPL（Standard Peripheral Library）。

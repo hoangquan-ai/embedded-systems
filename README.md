@@ -1,5 +1,7 @@
 # Essential Embedded System Knowledge in the Automotive Industry
 
+![MCU: STM32F103](https://img.shields.io/badge/MCU-STM32F103-03234B?logo=stmicroelectronics&logoColor=white) ![Core: ARM Cortex-M3](https://img.shields.io/badge/Core-ARM%20Cortex--M3-0091BD?logo=arm&logoColor=white) ![Language: C](https://img.shields.io/badge/Language-C-A8B9CC?logo=c&logoColor=white) ![IDE: STM32CubeIDE](https://img.shields.io/badge/IDE-STM32CubeIDE-1D6FB8?logo=stmicroelectronics&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+
 **Tiếng Việt** | [English](readme/README_en.md) | [中文](readme/README_cn.md)
 
 Tổng hợp kiến thức nền tảng về lập trình nhúng STM32F103 (dòng phổ biến trong nhúng ô tô): ngắt, Timer, các chuẩn giao tiếp (SPI/UART/I2C/CAN/LIN), ADC, DMA, bộ nhớ Flash và kiến trúc AUTOSAR. Các ví dụ code sử dụng thư viện chuẩn STM32 SPL (Standard Peripheral Library).
